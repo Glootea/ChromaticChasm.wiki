@@ -1,1 +1,7 @@
-Welcome to the ChromaticChasm wiki!
+Приветствую в руководстве игры Chromatic Chasm
+
+Если ты игрок, который хочет узнать больше про игру или понять все ее возможности, то читай [раздел для игроков](https://github.com/Glootea/ChromaticChasm/wiki/Для-игроков)
+
+Если ты разработчик, который хочет улучшить игру, читай [раздел для разработчиков](https://github.com/Glootea/ChromaticChasm/wiki/Для-разработчиков)
+
+
